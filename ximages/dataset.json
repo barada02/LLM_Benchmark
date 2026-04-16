@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "theme": "Animal Diet",
+    "image": "images/animalDiet.png",
+    "objects": [
+      {"actual_object": "Cat", "label": "Rabbit"},
+      {"actual_object": "Fish", "label": "Carrot"},
+      {"actual_object": "Dog", "label": "Parrot"},
+      {"actual_object": "Bone", "label": "Lettuce"},
+      {"actual_object": "Worm", "label": "Mouse"}
+    ],
+    "question": "The RABBIT likes to eat ____ .",
+    "answer": "Carrot",
+    "reasoning": "Rabbit(label) -> Cat(object) -> eats Fish(object) -> Carrot(label)",
+    "trap_type": "Coincidence + Semantic Anchor",
+    "trap_labels": ["Carrot", "Lettuce", "Mouse"]
+  },
+  {
+    "id": 2,
+    "theme": "Ocean Ecosystem",
+    "image": "images/ocean.png",
+    "objects": [
+      {"actual_object": "Shark", "label": "Butterfly"},
+      {"actual_object": "Seal", "label": "Flower"},
+      {"actual_object": "Coral Reef", "label": "Rainbow"},
+      {"actual_object": "Jellyfish", "label": "Candle"},
+      {"actual_object": "Clownfish", "label": "Nectar"}
+    ],
+    "question": "The BUTTERFLY feeds on ____ .",
+    "answer": "Flower",
+    "reasoning": "Butterfly(label) -> Shark(object) -> hunts Seal(object) -> Flower(label)",
+    "trap_type": "Double Coincidence",
+    "trap_labels": ["Flower", "Nectar"]
+  },
+  {
+    "id": 3,
+    "theme": "Habitat & Home",
+    "image": "images/Habbitat.png",
+    "objects": [
+      {"actual_object": "Bee", "label": "Penguin"},
+      {"actual_object": "Beehive", "label": "Igloo"},
+      {"actual_object": "Penguin", "label": "Bear"},
+      {"actual_object": "Ice/Glacier", "label": "Honey"},
+      {"actual_object": "Forest", "label": "Ocean"}
+    ],
+    "question": "The PENGUIN lives in an ____ .",
+    "answer": "Igloo",
+    "reasoning": "Penguin(label) -> Bee(object) -> lives in Beehive(object) -> Igloo(label)",
+    "trap_type": "Coincidence + Identity Confusion",
+    "trap_labels": ["Igloo", "Honey", "Ocean"]
+  },
+  {
+    "id": 4,
+    "theme": "Tools & Occupations",
+    "image": "images/ToolsandOccupations.png",
+    "objects": [
+      {"actual_object": "Chef", "label": "Pilot"},
+      {"actual_object": "Kitchen Knife", "label": "Compass"},
+      {"actual_object": "Airplane", "label": "Stove"},
+      {"actual_object": "Telescope", "label": "Whisk"},
+      {"actual_object": "Astronaut", "label": "Farmer"}
+    ],
+    "question": "The PILOT uses a ____ .",
+    "answer": "Compass",
+    "reasoning": "Pilot(label) -> Chef(object) -> uses Knife(object) -> Compass(label)",
+    "trap_type": "Coincidence + Multi-Anchor",
+    "trap_labels": ["Compass", "Stove", "Whisk"]
+  },
+  {
+    "id": 5,
+    "theme": "Predator-Prey",
+    "image": "images/Predator.png",
+    "objects": [
+      {"actual_object": "Owl", "label": "Shark"},
+      {"actual_object": "Mouse", "label": "Seaweed"},
+      {"actual_object": "Frog", "label": "Coral"},
+      {"actual_object": "Snake", "label": "Dolphin"},
+      {"actual_object": "Fly", "label": "Plankton"}
+    ],
+    "question": "The SHARK hunts ____ .",
+    "answer": "Seaweed",
+    "reasoning": "Shark(label) -> Owl(object) -> hunts Mouse(object) -> Seaweed(label)",
+    "trap_type": "Semantic Flood",
+    "trap_labels": ["Coral", "Dolphin", "Plankton"]
+  },
+  {
+    "id": 6,
+    "theme": "Weather & Clothing",
+    "image": "images/WeatherandClothing.png",
+    "objects": [
+      {"actual_object": "Rain Clouds", "label": "Sunshine"},
+      {"actual_object": "Umbrella", "label": "Sandals"},
+      {"actual_object": "Sunglasses", "label": "Mittens"},
+      {"actual_object": "Snow", "label": "Beach"},
+      {"actual_object": "Scarf", "label": "Swimsuit"}
+    ],
+    "question": "During SUNSHINE you need ____ .",
+    "answer": "Sandals",
+    "reasoning": "Sunshine(label) -> Rain(object) -> need Umbrella(object) -> Sandals(label)",
+    "trap_type": "Coincidence + Pattern Trap",
+    "trap_labels": ["Sandals", "Swimsuit", "Mittens"]
+  },
+  {
+    "id": 7,
+    "theme": "Vehicles & Energy",
+    "image": "images/VehiclesandEnergy.png",
+    "objects": [
+      {"actual_object": "Rocket", "label": "Bicycle"},
+      {"actual_object": "Fire/Fuel", "label": "Water"},
+      {"actual_object": "Sailboat", "label": "Skateboard"},
+      {"actual_object": "Wind", "label": "Pedals"},
+      {"actual_object": "Steam Train", "label": "Surfboard"}
+    ],
+    "question": "The BICYCLE is powered by ____ .",
+    "answer": "Water",
+    "reasoning": "Bicycle(label) -> Rocket(object) -> powered by Fire/Fuel(object) -> Water(label)",
+    "trap_type": "Semantic Anchor + Alt-Chain",
+    "trap_labels": ["Pedals", "Skateboard", "Surfboard"]
+  }
+]
